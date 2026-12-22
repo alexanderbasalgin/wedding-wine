@@ -31,11 +31,112 @@ figcaption a{flex-basis:100%;color:#6f2f45;font-size:13px}
 .bar button{font:inherit;font-weight:800;border:0;border-radius:12px;padding:10px 16px;cursor:pointer;background:#c48ca0;color:#2a2a2a}
 .bar button.x{background:transparent;color:#d8b0bb;padding:10px 8px}
 @media(max-width:520px){.g{grid-template-columns:1fr 1fr;gap:10px}.c{padding:7px;border-radius:16px}figcaption{flex-wrap:wrap;gap:2px 6px;padding:8px 3px 2px}figcaption span{font-size:13px}figcaption a{flex-basis:100%}.bar{gap:6px;padding:10px 10px 10px 14px;font-size:15px}.bar button{padding:9px 12px}}
+.anims{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.an{margin:0;background:#f5e6ec;border-radius:20px;padding:10px;color:#2a2a2a}
+.an.wide{grid-column:1/-1}
+.an figcaption span{font-size:15px}
+.an figcaption small{flex-basis:100%;color:#6f2f45;font-size:13px}
+.st{position:relative;overflow:hidden;border-radius:14px;background:#d8b0bb;aspect-ratio:1}
+.wide .st{aspect-ratio:2.2}
+.st img{position:absolute;display:block;max-width:none;user-select:none;-webkit-user-drag:none}
+/* котики */
+.cat{position:absolute;bottom:-2%;height:96%;aspect-ratio:1}
+.cat.k{left:8%}.cat.w{right:8%}
+.cat .tail{bottom:12%;transform-origin:50% 100%;animation:wag 1.8s ease-in-out infinite alternate}
+.cat.k .tail{left:70%;width:13%;bottom:8%}
+.cat.w .tail{left:18%;width:10%;bottom:8%;animation-delay:-.9s}
+.cat .body{left:25%;bottom:4%;width:50%}
+.cat .head{position:absolute;left:17%;bottom:36%;width:66%;aspect-ratio:640/512;transform-origin:50% 95%;animation:tilt 4.2s ease-in-out infinite}
+.cat.w .head{aspect-ratio:640/518;animation-delay:-2.1s;animation-direction:reverse}
+.cat .head img{inset:0;width:100%;height:100%}
+.cat .open{animation:blinkOpen 4.6s steps(1) infinite}
+.cat .shut{opacity:0;animation:blinkShut 4.6s steps(1) infinite}
+@keyframes wag{from{transform:var(--m,scaleX(1)) rotate(-9deg)}to{transform:var(--m,scaleX(1)) rotate(12deg)}}
+.cat.k .tail{--m:scaleX(-1)}
+@keyframes tilt{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes blinkOpen{0%,88%{opacity:1}89%,93%{opacity:0}94%{opacity:1}}
+@keyframes blinkShut{0%,88%{opacity:0}89%,93%{opacity:1}94%{opacity:0}}
+.float{width:7%;left:46.5%;bottom:30%;opacity:0;animation:floatUp 4.5s ease-in infinite}
+.float.f2{animation-delay:-1.5s;left:44%;width:5%}
+.float.f3{animation-delay:-3s;left:50%;width:6%}
+@keyframes floatUp{0%{transform:translate(0,0) scale(.4);opacity:0}15%{opacity:1}50%{transform:translate(-30%,-140%) scale(1)}100%{transform:translate(20%,-300%) scale(.9);opacity:0}}
+.tw{width:6%;animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(.2) rotate(0);opacity:0}50%{transform:scale(1) rotate(25deg);opacity:1}}
+/* конверт */
+.env{left:15%;width:70%;bottom:6%;z-index:2}
+.env-o{opacity:0;animation:envOpen 5s ease-in-out infinite}
+.env-c{animation:envClose 5s ease-in-out infinite}
+@keyframes envOpen{0%,22%{opacity:0}28%,82%{opacity:1}88%,100%{opacity:0}}
+@keyframes envClose{0%,22%{opacity:1}28%,82%{opacity:0}88%,100%{opacity:1}}
+.env-h{left:38%;width:24%;bottom:30%;z-index:1;opacity:0;animation:heartOut 5s ease-out infinite}
+@keyframes heartOut{0%,28%{transform:translateY(0) scale(.6);opacity:0}32%{opacity:1}55%{transform:translateY(-215%) scale(1)}62%{transform:translateY(-195%) scale(1.08)}70%,80%{transform:translateY(-205%) scale(1);opacity:1}86%,100%{transform:translateY(0) scale(.6);opacity:0}}
+/* лапки */
+.paw{bottom:-4%;width:34%;transform-origin:50% 100%}
+.paw.l{left:12%;animation:waveL 1.4s ease-in-out infinite alternate}
+.paw.r{right:12%;animation:waveR 1.4s ease-in-out infinite alternate}
+@keyframes waveL{from{transform:rotate(-16deg)}to{transform:rotate(6deg)}}
+@keyframes waveR{from{transform:rotate(-6deg) translateY(4%)}to{transform:rotate(16deg) translateY(-4%)}}
+/* самолёт */
+.trail{position:absolute;left:0;right:0;top:56%;height:5px;background:repeating-linear-gradient(90deg,#f5e6ec 0 18px,transparent 18px 34px);opacity:.75;animation:dash 1s linear infinite}
+@keyframes dash{to{background-position:-34px 0}}
+.plane{width:46%;top:32%;left:-50%;animation:fly 6s linear infinite}
+@keyframes fly{0%{transform:translate(0,0) rotate(-3deg)}25%{transform:translate(70%,-12%) rotate(3deg)}50%{transform:translate(160%,0) rotate(-3deg)}75%{transform:translate(240%,-12%) rotate(3deg)}100%{transform:translate(330%,0) rotate(-3deg)}}
+/* кольцо */
+.ring{left:24%;width:52%;top:13%;transform-origin:50% 60%;animation:sway 3.2s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(7deg) translateY(-3%)}}
+.ring-s{width:16%;animation:twinkle 2s ease-in-out infinite}
+/* конфетти */
+.cf{width:var(--w,14%);left:var(--x);top:-20%;animation:fall var(--d,4s) linear infinite;animation-delay:var(--t,0s)}
+@keyframes fall{from{transform:translateY(0) rotate(0)}to{transform:translateY(1000%) rotate(var(--r,360deg))}}
+/* сердце */
+.beat{left:18%;width:64%;top:17%;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{0%,40%,100%{transform:scale(1)}12%{transform:scale(1.12)}24%{transform:scale(.97)}32%{transform:scale(1.07)}}
+.an.paused .st *,.an.paused .st{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.st,.st *{animation-play-state:paused!important}}
+@media(max-width:900px){.anims{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.anims{gap:10px}.an{padding:7px;border-radius:16px}.wide .st{aspect-ratio:1.25}.cat{height:84%}.cat.k{left:-7%}.cat.w{right:-7%}.an figcaption span{font-size:13px}}
+
 </style></head><body>
 <main>
 <header><p class="k">Свадебный сайт · палитра бордо и пудры</p>
 <h1>Котики: выберите картинки</h1>
 <p>Нажмите на понравившиеся, внизу соберётся список номеров. Его можно скопировать и прислать мне. Фон у картинок прозрачный, розовая подложка только для просмотра. «Крупно» открывает картинку в полном размере.</p></header>
+<section><h2>Анимации из слоёв</h2><p>Так слои могут ожить на сайте. Это примеры: любую можно поставить в нужный раздел, поменять скорость и размер. Нажмите на анимацию, чтобы поставить её на паузу.</p>
+<div class="anims">
+<figure class="an wide"><div class="st">
+<div class="cat k"><img class="tail" src="anim/b07.webp" alt=""><img class="body" src="anim/b05.webp" alt=""><div class="head"><img class="open" src="anim/b01.webp" alt=""><img class="shut" src="anim/b02.webp" alt=""></div></div>
+<div class="cat w"><img class="tail" src="anim/b08.webp" alt=""><img class="body" src="anim/b06.webp" alt=""><div class="head"><img src="anim/b03.webp" alt=""></div></div>
+<img class="float f1" src="anim/b10.webp" alt=""><img class="float f2" src="anim/b10.webp" alt=""><img class="float f3" src="anim/b10.webp" alt="">
+<img class="tw" src="anim/b11.webp" alt="" style="left:4%;top:12%"><img class="tw" src="anim/b11.webp" alt="" style="right:5%;top:20%;animation-delay:-1.2s"><img class="tw" src="anim/b11.webp" alt="" style="left:47%;top:6%;width:4%;animation-delay:-.6s">
+</div><figcaption><b>1</b><span>Пара: моргает, кивает, машет хвостами</span><small>B1, B2, B3, B5, B6, B7, B8, B10, B11. Подойдёт для обложки или финала</small></figcaption></figure>
+<figure class="an"><div class="st">
+<img class="env-h" src="anim/b10.webp" alt=""><img class="env env-c" src="anim/b15.webp" alt=""><img class="env env-o" src="anim/b16.webp" alt="">
+</div><figcaption><b>2</b><span>Конверт открывается</span><small>B15, B16, B10. Для раздела с анкетой</small></figcaption></figure>
+<figure class="an"><div class="st">
+<img class="paw l" src="anim/paw1.webp" alt=""><img class="paw r" src="anim/paw2.webp" alt="">
+</div><figcaption><b>3</b><span>Лапки машут «привет»</span><small>B9, разрезан на две лапки</small></figcaption></figure>
+<figure class="an"><div class="st">
+<div class="trail"></div><img class="plane" src="anim/b13.webp" alt="">
+</div><figcaption><b>4</b><span>Самолётик летит</span><small>B13. Для блока про перелёт</small></figcaption></figure>
+<figure class="an"><div class="st">
+<img class="ring" src="anim/b12.webp" alt=""><img class="ring-s" src="anim/b11.webp" alt="" style="left:10%;top:14%"><img class="ring-s" src="anim/b11.webp" alt="" style="right:10%;top:44%;animation-delay:-.7s;width:12%"><img class="ring-s" src="anim/b11.webp" alt="" style="left:20%;bottom:10%;animation-delay:-1.3s;width:10%">
+</div><figcaption><b>5</b><span>Кольцо поблёскивает</span><small>B12, B11</small></figcaption></figure>
+<figure class="an"><div class="st">
+<img class="cf" src="anim/conf1.webp" alt="" style="--x:6%;--d:4.2s;--t:-.5s;--r:300deg">
+<img class="cf" src="anim/conf2.webp" alt="" style="--x:24%;--d:3.6s;--t:-2.4s;--r:-420deg;--w:12%">
+<img class="cf" src="anim/conf3.webp" alt="" style="--x:42%;--d:4.8s;--t:-1.2s;--r:240deg">
+<img class="cf" src="anim/conf4.webp" alt="" style="--x:62%;--d:3.9s;--t:-3.1s;--r:-300deg;--w:12%">
+<img class="cf" src="anim/conf5.webp" alt="" style="--x:80%;--d:4.4s;--t:-.2s;--r:380deg">
+<img class="cf" src="anim/conf3.webp" alt="" style="--x:14%;--d:5s;--t:-3.6s;--r:-260deg;--w:9%">
+<img class="cf" src="anim/conf1.webp" alt="" style="--x:52%;--d:4.1s;--t:-2s;--r:420deg;--w:9%">
+<img class="cf" src="anim/conf5.webp" alt="" style="--x:72%;--d:5.4s;--t:-4.4s;--r:-360deg;--w:10%">
+</div><figcaption><b>6</b><span>Конфетти падают</span><small>B14, разрезан на пять кусочков</small></figcaption></figure>
+<figure class="an"><div class="st">
+<img class="beat" src="anim/b10.webp" alt="">
+</div><figcaption><b>7</b><span>Сердечко бьётся</span><small>B10</small></figcaption></figure>
+</div></section>
+<script>document.querySelectorAll('.an').forEach(a=>{a.style.cursor='pointer';a.addEventListener('click',()=>a.classList.toggle('paused'))})</script>
+
 <section><h2>Сцены</h2><p>Отдельные картинки для разделов сайта: обложка, программа, подарки, финал.</p>
 <div class="g">
 <figure class="c" data-code="A1"><button type="button" class="pick" aria-pressed="false" aria-label="Выбрать A1"><img src="img/a01-groom-bride-s.webp" alt="Жених и невеста" loading="lazy" width="640" height="640"><span class="tick">✓</span></button><figcaption><b>A1</b><span>Жених и невеста</span><a href="img/a01-groom-bride.webp" target="_blank" rel="noopener">крупно</a></figcaption></figure>
