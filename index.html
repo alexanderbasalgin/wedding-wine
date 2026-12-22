@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#4b2e3a">
+<title>Александр и Екатерина - свадьба в Сингапуре</title>
+<link rel="preload" href="fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="art/love-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="theme.css">
+<style>
+/* Вариант «бордо и пудра»: раскладка и рисунки как в meow/, все цвета из палитры дресс-кода
+   #000000 #2A2A2A #4B2E3A #6F2F45 #8E3D56 #A96478 #C48CA0 #D8B0BB #E8CDD6 #F5E6EC.
+   Имена переменных остались от theme.css: --lime теперь светлая пудра, --yellow роза и т.д. */
+.meow{--bg:#4b2e3a;--panel:#6f2f45;--ink:#2a2a2a;--paper:#f5e6ec;--muted:#d8b0bb;
+  --lime:#e8cdd6;--pink:#c48ca0;--lilac:#d8b0bb;--stripe:#8e3d56;--yellow:#a96478}
+@media (hover:hover){.meow .mw-button:hover{background:#4b2e3a}}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,figure,fieldset{margin:0}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+.meow main{padding:24px 0 0}
+.meow section,.meow .final{margin-top:var(--space)}
+.meow h2 em{font-style:normal;color:var(--pink)}
+.lead{margin-top:12px;font-size:clamp(16px,1.3vw,18px);color:var(--muted);max-width:46ch}
+.split{display:grid;gap:22px}
+.ink{color:var(--ink)}
+.ink .lead{color:var(--ink)}
+.ink h2 em{color:inherit}
+
+/* ---------- первый экран: афиша ---------- */
+.poster{position:relative;isolation:isolate;overflow:hidden;color:var(--ink);background:var(--lime);border-radius:30px;
+  min-height:clamp(380px,33vw,480px);display:flex;align-items:center}
+.copy{margin-inline-start:5%;padding-block:40px;max-width:44%}
+.couple{display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px}
+.couple svg{width:1em;height:1em;fill:currentColor;transform:rotate(-8deg)}
+.meow .copy h1{margin:20px 0 18px -.05em;font-size:min(5.65vw,80px)}
+.copy h1 .l1{position:relative;display:inline-block}
+.seal{position:absolute;top:50%;left:calc(100% + .3em);width:1.49em;max-width:none;transform:translateY(-45%) rotate(-12deg)}
+.sub{font-size:clamp(17px,1.45vw,21px);font-weight:560;letter-spacing:-.022em;line-height:1.35;margin-bottom:26px}
+.sub b{font-weight:800}
+.artwork{position:absolute;z-index:-1;width:53.6%;right:0;bottom:0;pointer-events:none}
+.artwork .cats{position:relative;width:100%}
+.artwork .stripes{position:absolute;right:0;bottom:0;width:100%;max-width:none}
+
+/* ---------- это мы ---------- */
+.meow .us{padding:clamp(24px,3.6vw,54px) 5%}
+.stickers{position:relative;height:330px;width:100%;max-width:440px;margin:0 auto}
+.st{position:absolute;width:56%;aspect-ratio:1;border-radius:50%;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;
+  box-shadow:0 0 0 5px var(--paper)}
+.st.a{left:2%;top:14px;background:var(--pink);transform:rotate(-8deg)}
+.st.b{right:2%;top:96px;background:var(--lilac);transform:rotate(7deg)}
+.st img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.st img.ph{width:96%;height:auto;object-fit:contain;margin-bottom:-6%}
+.st .lbl{position:absolute;top:20px;left:16%;right:16%;text-align:center;font:800 11px/1.2 var(--font);text-transform:uppercase;letter-spacing:.085em;color:var(--ink)}
+.tag{position:absolute;font:820 13px/1 var(--font);text-transform:uppercase;letter-spacing:.085em;white-space:nowrap;
+  padding:9px 14px;border-radius:100px;color:var(--ink)}
+.stickers .t1{left:0;top:262px;background:var(--yellow);transform:rotate(-6deg)}
+.stickers .t2{right:2%;top:40px;background:var(--lime);transform:rotate(7deg)}
+.js .pop{opacity:0;transform:scale(.4) rotate(-20deg)}
+.js .pop.on{opacity:1;transition:opacity .4s,transform .9s cubic-bezier(.3,1.6,.5,1)}
+.js .st.a.on{transform:rotate(-8deg)}.js .st.b.on{transform:rotate(7deg);transition-delay:.25s}
+
+/* ---------- отсчёт ---------- */
+.count{background:var(--pink);color:var(--ink);border-radius:30px;padding:clamp(22px,3vw,44px) 5%}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.cd div{border:3px solid var(--ink);border-radius:20px;padding:16px 4px 12px;text-align:center}
+.cd b{display:block;font:805 clamp(22px,6.6vw,72px)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.cd span{display:block;margin-top:8px;font:820 12px/1.2 var(--font);text-transform:uppercase;letter-spacing:.085em}
+.cd b.flip{animation:flip .45s ease}
+@keyframes flip{0%{transform:translateY(-35%);opacity:0}100%{transform:none;opacity:1}}
+
+/* ---------- дата: штамп и календарь ---------- */
+.stamp{width:min(220px,62vw);aspect-ratio:1;margin:28px 0 0 4px}
+.stamp svg{width:100%;height:100%;overflow:visible}
+.js .stamp{opacity:0;transform:scale(2.2) rotate(8deg)}
+.js .stamp.on{opacity:1;transform:rotate(-12deg);transition:transform .45s cubic-bezier(.5,0,.75,0),opacity .2s}
+.calendar .m{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:2px 2px 14px}
+.calendar .m b{font:820 clamp(26px,2.4vw,34px)/1.09 var(--font);letter-spacing:-.045em}
+.calendar .m span{color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;row-gap:6px;font-size:17px;position:relative;z-index:0}
+.grid .wd{font:820 12px/2 var(--font);text-transform:uppercase;letter-spacing:.085em;color:var(--muted)}
+.grid .x{color:#a96478}
+.grid .d{line-height:40px;position:relative}
+.grid .hit{color:var(--ink);font-weight:800}
+.grid .hit::before,.grid .hit::after{content:"";position:absolute;left:50%;top:50%;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;z-index:-1}
+.grid .hit::before{background:var(--lime)}
+.grid .hit::after{border:2px solid var(--lime);animation:pulse 2s infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.8}to{transform:scale(1.8);opacity:0}}
+
+/* ---------- программа: маршрут с самолётиком ---------- */
+.route{position:relative;padding-left:64px}
+.route .rail{position:absolute;left:26px;top:8px;bottom:8px;width:0;border-left:3px dashed #8e3d56}
+.route .fill{position:absolute;left:25px;top:8px;width:5px;border-radius:3px;background:var(--lime);height:0}
+.route .plane{position:absolute;left:8px;top:0;width:40px;height:40px;color:var(--lime);transition:top .12s linear}
+.stop{position:relative;padding:0 0 30px}
+.stop:last-child{padding-bottom:4px}
+.stop::before{content:"";position:absolute;left:-46px;top:10px;width:18px;height:18px;border-radius:50%;background:var(--panel);border:3px solid #a96478;transition:.4s}
+.stop.passed::before{background:var(--lime);border-color:var(--lime);transform:scale(1.15)}
+.stop b{display:block;font:805 clamp(26px,2.3vw,32px)/1.1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stop strong{display:block;margin-top:4px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.stop span{color:var(--muted)}
+
+/* ---------- Сингапур ---------- */
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);margin-top:24px}
+.fact b{display:block;font:820 clamp(22px,2vw,28px)/1.1 var(--font);letter-spacing:-.045em}
+.fact span{display:block;margin-top:6px;font-size:15px;color:var(--muted)}
+.fact:nth-child(1) b{color:#f5e6ec}.fact:nth-child(2) b{color:#e8cdd6}
+.fact:nth-child(3) b{color:#d8b0bb}.fact:nth-child(4) b{color:#c48ca0}
+.venue{margin-top:var(--gap);position:relative;overflow:hidden;border-radius:var(--radius);background:#8e3d56;color:var(--paper);
+  padding:clamp(22px,2.6vw,36px) 5%;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.venue b{display:block;font:820 clamp(26px,2.4vw,34px)/1.09 var(--font);letter-spacing:-.045em}
+.venue p{margin-top:8px;font-size:17px}
+.venue b,.venue p{position:relative;z-index:1;max-width:62%}
+.venue img{position:absolute;right:4%;top:50%;width:clamp(100px,14vw,170px);transform:translateY(-50%)}
+
+/* ---------- дресс-код ---------- */
+.meow .dress .mw-card{position:relative;padding:clamp(22px,3vw,44px) 5%}
+.dress .bow{position:absolute;right:4%;top:clamp(14px,2vw,30px);width:clamp(84px,10vw,140px)}
+.dress h2,.dress .lead{max-width:calc(100% - 100px)}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 10px;max-width:680px}
+.swatches{margin-top:26px}
+.sw{aspect-ratio:3/4;border-radius:16px;position:relative;transform-origin:top center;box-shadow:inset 0 0 0 1px #ffffff2e}
+.js .sw{opacity:0;transform:translateY(-30px) rotate(-6deg)}
+.js .sw.on{opacity:1;transform:none;transition:transform .9s cubic-bezier(.3,1.5,.5,1),opacity .4s}
+@media (hover:hover){.sw:hover{animation:flutter .9s ease}}
+@keyframes flutter{30%{transform:rotate(4deg)}60%{transform:rotate(-3deg)}}
+.sw-n{display:block;margin-top:8px;font:820 11px/1.2 var(--font);text-transform:uppercase;letter-spacing:.06em;text-align:center;color:var(--muted)}
+
+/* ---------- подарки: конверт открывается ---------- */
+.env{position:relative;width:min(320px,86%);aspect-ratio:3/2;margin:150px auto 8px;perspective:900px}
+.env .back{position:absolute;inset:0;background:#8e3d56;border-radius:12px}
+.env .card{position:absolute;left:7%;right:7%;top:8%;height:84%;background:var(--paper);color:var(--ink);border-radius:10px;padding:16px;text-align:center;
+  display:flex;flex-direction:column;justify-content:center;gap:6px;transition:transform 1s .5s cubic-bezier(.3,1.3,.5,1)}
+.env .card b{font:820 22px/1.1 var(--font);letter-spacing:-.04em}
+.env .card span{font-size:14px;line-height:1.35;color:#6f2f45}
+.env .front{position:absolute;inset:0;border-radius:12px;background:var(--pink);clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%)}
+.env .flap{position:absolute;left:0;right:0;top:0;height:58%;background:#a96478;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s ease}
+.env .seal{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:50%;background:var(--lime);border:3px solid var(--ink);
+  display:grid;place-items:center;color:var(--ink);font:805 14px var(--display);letter-spacing:-.04em;transition:opacity .3s}
+.env.open .flap{transform:rotateX(180deg);z-index:0}
+.env.open .seal{opacity:0}
+.env.open .card{transform:translateY(-62%);z-index:1}
+.env.open .front{z-index:2}
+
+/* ---------- анкета ---------- */
+.rsvp{background:var(--lilac);color:var(--ink);border-radius:30px;padding:clamp(24px,3.6vw,54px) 5%}
+.rsvp .head{position:relative}
+.meow .rsvp h2{font-size:clamp(34px,4.1vw,60px);line-height:1.02;padding-right:22%}
+.meow .rsvp h2 em{color:inherit}
+.rsvp .lead{color:var(--ink);margin-top:16px}
+.rsvp .heart{position:absolute;right:2%;top:-4px;width:clamp(64px,8vw,110px);transform:rotate(13deg)}
+.form-card{position:relative;color:var(--paper)}
+.fc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 10px;padding-bottom:18px;border-bottom:2px dashed #8e3d56;margin-bottom:22px}
+.fc-head b{font:820 22px/1.1 var(--font);letter-spacing:-.045em;white-space:nowrap}
+.fc-head span{font:820 12px/1.2 var(--font);letter-spacing:.085em;color:var(--muted);text-align:right}
+.field{margin-bottom:20px}
+.field>label,legend{display:block;font-weight:650;font-size:15px;margin-bottom:8px;padding:0}
+fieldset{border:0;margin:0 0 20px;padding:0;min-width:0}
+.in{display:block;width:100%;height:50px;background:var(--bg);border:1px solid #a96478;border-radius:14px;color:var(--paper);
+  font:500 16px/1.35 var(--font);padding:0 16px;outline:none}
+.in:focus{border-color:var(--lime);box-shadow:0 0 0 1px var(--lime)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:100px;background:#8e3d56;font-size:15px;font-weight:650;
+  cursor:pointer;user-select:none;transition:background-color var(--ease),color var(--ease)}
+@media (hover:hover){.chip span:hover{background:#a96478}}
+.chip input:checked+span{background:var(--lime);color:var(--ink)}
+.chip input:checked+span::before{content:"";width:10px;height:5px;border:2px solid currentColor;border-top:0;border-right:0;transform:translateY(-1px) rotate(-45deg)}
+.chip input:focus-visible+span{outline:2px solid var(--paper);outline-offset:3px}
+.meow .send{width:100%;margin-top:6px;background:var(--lime);color:var(--ink)}
+@media (hover:hover){.meow .send:hover{background:#f5e6ec}}
+.meow .send:focus-visible{outline-color:var(--lime)}
+.approved{position:absolute;right:16px;top:110px;width:170px;color:var(--lime);pointer-events:none;opacity:0;transform:scale(2.4) rotate(10deg)}
+.done .approved{opacity:1;transform:rotate(-14deg);transition:transform .4s cubic-bezier(.5,0,.75,0),opacity .15s}
+.done-msg{display:none;margin-top:16px;text-align:center;color:var(--lime);font-weight:700}
+.done .done-msg{display:block}
+.demo{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+
+/* ---------- финал ---------- */
+.final{position:relative;isolation:isolate;overflow:hidden;color:var(--ink);background:var(--lime);border-radius:30px;
+  min-height:clamp(340px,30vw,440px);display:flex;align-items:center;margin-bottom:40px}
+.final .copy{max-width:46%}
+.meow .final .big{margin-left:-.05em;font-size:min(4.3vw,62px)}
+.final .artwork{width:50%}
+.final .sig{margin-top:18px;font-size:clamp(16px,1.3vw,19px);font-weight:600}
+#fireworks{position:absolute;inset:0 50% 0 0;pointer-events:none;z-index:-1}
+.fw{position:absolute;width:6px;height:6px;border-radius:50%}
+.fw i{position:absolute;left:0;top:0;width:6px;height:6px;border-radius:50%;background:currentColor;animation:burst 2.6s ease-out infinite;animation-delay:inherit;opacity:0}
+@keyframes burst{0%{transform:rotate(var(--a)) translateX(0);opacity:1}70%{opacity:1}100%{transform:rotate(var(--a)) translateX(40px);opacity:0}}
+
+/* ---------- появление ---------- */
+.js .rv{opacity:0;transform:translateY(28px)}
+.js .rv.on{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .poster .copy>*{opacity:0;transform:translateY(18px);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.js .poster .copy>:nth-child(2){animation-delay:.15s}.js .poster .copy>:nth-child(3){animation-delay:.35s}.js .poster .copy>:nth-child(4){animation-delay:.5s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv,.js .poster .copy>*{opacity:1;transform:none}
+  .js .pop,.js .sw{opacity:1;transform:none}
+  .js .stamp{opacity:1;transform:rotate(-12deg)}
+  .fw{display:none}
+}
+
+/* ---------- раскладка по ширине ---------- */
+@media (min-width:900px){
+  .split{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:5%;align-items:center}
+  .split.top{align-items:start}
+  .split.top>:first-child{position:sticky;top:28px}
+  .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .swatches{grid-template-columns:repeat(10,minmax(0,1fr));max-width:none}
+  .gifts .env{margin:130px auto 10px}
+  .rsvp .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:5%}
+}
+@media (max-width:1000px){
+  .poster,.final,.count,.rsvp{border-radius:24px}
+  .poster{min-height:330px}
+  .copy{padding-block:32px}
+  .meow .copy h1{margin-block:16px}
+  .sub{margin-bottom:21px}
+}
+@media (min-width:701px) and (max-width:799px){
+  .meow .copy .mw-button{font-size:15px;padding-inline:20px;min-height:48px}
+  .artwork{width:52%}
+}
+@media (max-width:700px){
+  .meow main{padding-top:16px}
+  .poster,.final{display:block;min-height:0}
+  .copy,.final .copy{margin:0;padding:7.5% 6.5% 0;max-width:none}
+  .meow .copy h1{font-size:clamp(34px,10.8vw,60px);margin-block:16px 13px}
+  .seal{width:1.57em}
+  .sub{font-size:clamp(15px,4vw,19px);margin-bottom:18px}
+  .artwork{position:relative;width:min(100%,550px);margin:15px 0 0 auto}
+  .artwork .stripes{width:98%;transform:rotate(2deg);transform-origin:50% 100%}
+  .meow .us,.count,.rsvp,.meow .dress .mw-card{padding:24px 18px}
+  .stickers{height:300px}
+  .stickers .t1{top:240px}
+  .cd{gap:6px}
+  .cd div{border-width:2.5px;border-radius:16px;padding:12px 2px 10px}
+  .cd span{font-size:10px;letter-spacing:.05em}
+  .stamp{margin-inline:auto}
+  .venue{padding:22px 18px;min-height:0}
+  .venue b,.venue p{max-width:64%}
+  .venue img{right:10px;width:96px}
+  .dress .bow{width:78px;right:12px}
+  .dress h2{max-width:calc(100% - 70px)}
+  .dress .lead{max-width:none}
+  .swatches{gap:14px 6px}
+  .sw-n{font-size:10px;letter-spacing:.03em}
+  .rsvp .split{gap:22px}
+  .meow .rsvp h2{font-size:clamp(32px,8.9vw,46px)}
+  .rsvp .heart{width:20%;right:4%;top:0}
+  .meow .final .big{font-size:clamp(32px,9.6vw,52px)}
+  .final .sig{margin-bottom:6px}
+  .final .artwork{width:min(100%,550px)}
+  #fireworks{inset:auto 0 0 0;height:50%}
+  .meow .send{min-height:52px}
+}
+@media (max-width:365px){
+  .meow .mw-wrap{width:calc(100% - 24px)}
+  .meow .mw-button{font-size:14px;padding-inline:16px;gap:9px}
+  .meow .form-card{padding:16px}
+  .chip span{font-size:14px;padding:0 14px}
+  .facts{grid-template-columns:1fr}
+  .st .lbl{font-size:10px;top:16px}
+}
+</style>
+</head>
+<body class="meow">
+<main class="mw-wrap">
+
+<!-- ===== Первый экран ===== -->
+<header class="poster" id="top">
+  <div class="copy">
+    <div class="mw-kicker couple"><span id="n1">Александр</span><svg viewBox="0 0 24 24" aria-label="и" role="img"><path d="M12 22C8 18 1 13 1 8C1 1 9 0 12 5C16 0 23 1 23 8C23 13 16 19 12 22Z"/></svg><span id="n2">Екатерина</span></div>
+    <h1 class="mw-display"><span class="l1">Мы<img class="seal" src="art/rings-sticker.svg" alt=""></span><br>женимся</h1>
+    <p class="sub">и зовём вас в Сингапур<br><b id="when">12 сентября 2027</b></p>
+    <a class="mw-button" href="#rsvp">Ответить на приглашение <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <div class="artwork" aria-hidden="true">
+    <img class="stripes" src="art/stripes.svg" alt="">
+    <img class="cats" src="art/cats.svg" alt="">
+  </div>
+</header>
+
+<!-- ===== Это мы ===== -->
+<section class="us mw-card" id="us">
+  <div class="split">
+    <div>
+      <h2 class="mw-heading rv">Наконец-то <em>мы женимся!</em></h2>
+      <p class="lead rv">Сначала была одна случайная встреча, потом тысячи общих дней. А теперь мы хотим отметить самое главное там, где всегда лето</p>
+    </div>
+    <div class="stickers">
+      <!-- Фото-стикеры (PNG без фона) в photos/. Заглушки-котики: art/black-cat.svg, art/cream-cat.svg с классом ph -->
+      <figure class="st a pop"><img src="photos/alexander.png" alt="Александр"></figure>
+      <figure class="st b pop"><img src="photos/ekaterina.png" alt="Екатерина"></figure>
+      <span class="tag t1 rv">это он</span>
+      <span class="tag t2 rv">а это она</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Отсчёт ===== -->
+<section class="count" aria-label="Обратный отсчёт">
+  <p class="mw-kicker">до свадьбы осталось</p>
+  <div class="cd" id="cd">
+    <div><b id="cd-d">0</b><span>дней</span></div>
+    <div><b id="cd-h">00</b><span>часов</span></div>
+    <div><b id="cd-m">00</b><span>минут</span></div>
+    <div><b id="cd-s">00</b><span>секунд</span></div>
+  </div>
+</section>
+
+<!-- ===== Дата ===== -->
+<section class="when-sec">
+  <div class="split">
+    <div>
+      <h2 class="mw-heading rv">Сохраните <em>дату</em></h2>
+      <p class="lead rv">Дорогие родные и друзья! Будем счастливы, если в этот день вы будете рядом с нами</p>
+      <div class="stamp" id="stamp">
+        <svg viewBox="0 0 200 200" aria-label="Штамп: Сингапур, 12 сентября 2027" role="img">
+          <defs><path id="ring" d="M100 100 m -73 0 a 73 73 0 1 1 146 0 a 73 73 0 1 1 -146 0"/></defs>
+          <circle cx="104" cy="106" r="92" fill="#000000"/>
+          <circle cx="100" cy="100" r="92" fill="#d8b0bb" stroke="#2a2a2a" stroke-width="4"/>
+          <circle cx="100" cy="100" r="57" fill="none" stroke="#2a2a2a" stroke-width="3"/>
+          <text font-family="Onest,Arial" font-weight="820" font-size="14" fill="#2a2a2a" letter-spacing="2.6"><textPath href="#ring">SINGAPORE · СИНГАПУР · SINGAPORE ·</textPath></text>
+          <text x="100" y="100" text-anchor="middle" font-family="Unbounded,Arial Black" font-weight="805" font-size="44" letter-spacing="-2" fill="#2a2a2a">12</text>
+          <text x="100" y="124" text-anchor="middle" font-family="Onest,Arial" font-weight="820" font-size="15" letter-spacing="1.5" fill="#2a2a2a">SEP 2027</text>
+        </svg>
+      </div>
+    </div>
+    <div class="mw-card calendar rv">
+      <div class="m"><b id="cal-m">сентябрь</b><span id="cal-w">воскресенье</span></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Программа ===== -->
+<section class="plan">
+  <div class="split top">
+    <div>
+      <h2 class="mw-heading rv">План <em>нашего дня</em></h2>
+      <p class="lead rv">Время местное, сингапурское</p>
+    </div>
+    <div class="mw-card">
+      <div class="route" id="route">
+        <div class="rail"></div><div class="fill" id="fill"></div>
+        <svg class="plane" id="plane" viewBox="-14 -14 28 28" aria-hidden="true"><g transform="rotate(90)" fill="currentColor"><path d="M-11 0 L9 -1.4 C13 -1.4 14 0 9 1.4 L-11 0 Z M-2 0 L-8 -10 L-4 -10 L5 0 Z M-2 0 L-8 10 L-4 10 L5 0 Z M-10 0 L-13 -5 L-11 -5 L-6 0 Z"/></g></svg>
+        <div id="stops"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Сингапур ===== -->
+<section class="sg">
+  <h2 class="mw-heading rv">Немного <em>о Сингапуре</em></h2>
+  <p class="lead rv">Чтобы собраться в дорогу без сюрпризов</p>
+  <div class="facts">
+    <div class="fact mw-card rv"><b>+5 часов</b><span>к московскому времени</span></div>
+    <div class="fact mw-card rv"><b>около +30°</b><span>днём в сентябре, влажно, бывают ливни</span></div>
+    <div class="fact mw-card rv"><b>SGD</b><span>сингапурский доллар, карты принимают почти везде</span></div>
+    <div class="fact mw-card rv"><b>Розетки G</b><span>британского типа, возьмите переходник</span></div>
+  </div>
+  <div class="venue rv">
+    <b id="venue">Место праздника</b>
+    <p id="venue-note">Площадку объявим совсем скоро. Подскажем и с отелями рядом</p>
+    <img src="art/map-pin.svg" alt="">
+  </div>
+</section>
+
+<!-- ===== Дресс-код ===== -->
+<section class="dress">
+  <div class="mw-card">
+    <img class="bow" src="art/bow-tie.svg" alt="">
+    <h2 class="mw-heading rv">Дресс-<em>код</em></h2>
+    <p class="lead rv">Тропический коктейль: лёгкие ткани, светлые и сочные оттенки. Будет жарко, так что выбирайте то, в чём удобно танцевать</p>
+    <div class="swatches" id="swatches"></div>
+  </div>
+</section>
+
+<!-- ===== Подарки ===== -->
+<section class="gifts">
+  <div class="split">
+    <div>
+      <h2 class="mw-heading rv">О <em>подарках</em></h2>
+      <p class="lead rv">Ваше присутствие на другом конце света - уже огромный подарок. Если захотите добавить что-то ещё, будем рады вкладу в наше путешествие</p>
+    </div>
+    <div class="env" id="env">
+      <div class="back"></div>
+      <div class="card"><b>в медовый месяц</b><span>конверт можно отдать прямо на празднике</span></div>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <div class="seal">А&amp;Е</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Анкета ===== -->
+<section class="rsvp" id="rsvp">
+  <div class="split top">
+    <div class="head">
+      <h2 class="mw-display rv">Анкета <em>гостя</em></h2>
+      <img class="heart" src="art/heart.svg" alt="">
+      <p class="lead rv">Пожалуйста, ответьте до <span id="deadline"></span>: так мы успеем всё спланировать и помочь с поездкой</p>
+    </div>
+    <div class="form-card mw-card rv" id="fc">
+      <div class="fc-head"><b>Карта прибытия</b><span style="white-space:nowrap">SIN · <span id="fc-date"></span></span></div>
+      <form id="form">
+        <div class="field"><label for="g-name">Имя и фамилия</label><input class="in" id="g-name" name="name" autocomplete="name" required></div>
+        <fieldset><legend>Сможете прилететь?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="attend" value="yes" required><span>Конечно!</span></label>
+            <label class="chip"><input type="radio" name="attend" value="no"><span>Не получится</span></label>
+            <label class="chip"><input type="radio" name="attend" value="later"><span>Отвечу позже</span></label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="g-plus">С кем будете? Имена спутников</label><input class="in" id="g-plus" name="plus"></div>
+        <fieldset><legend>Нужна помощь с отелем или перелётом?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="help" value="hotel"><span>С отелем</span></label>
+            <label class="chip"><input type="radio" name="help" value="both"><span>С тем и другим</span></label>
+            <label class="chip"><input type="radio" name="help" value="no"><span>Справлюсь сам</span></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Что будете пить?</legend><div class="chips" id="drinks"></div></fieldset>
+        <div class="field"><label for="g-food">Аллергии и пожелания по еде</label><input class="in" id="g-food" name="food"></div>
+        <button class="mw-button send" type="submit">Отправить ответ</button>
+        <p class="demo">Демо-версия: ответ пока никуда не отправляется</p>
+      </form>
+      <div class="done-msg" role="status">Спасибо! Ответ принят, ждём вас в Сингапуре</div>
+      <svg class="approved" viewBox="0 0 170 80" aria-hidden="true"><rect x="4" y="4" width="162" height="72" rx="14" fill="none" stroke="currentColor" stroke-width="4"/><text x="85" y="51" text-anchor="middle" font-family="Unbounded,Arial Black" font-weight="805" font-size="24" letter-spacing="-1" fill="currentColor">ПРИНЯТО</text></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Финал ===== -->
+<footer class="final">
+  <div class="copy">
+    <div class="mw-display big rv">Ждём вас<br>в Сингапуре!</div>
+    <p class="sig rv"><span id="sig-date"></span> · ваши <span id="sig-names"></span></p>
+  </div>
+  <div id="fireworks" aria-hidden="true"></div>
+  <div class="artwork" aria-hidden="true">
+    <img class="stripes" src="art/stripes.svg" alt="">
+    <img class="cats" src="art/cats.svg" alt="">
+  </div>
+</footer>
+
+</main>
+
+<script>
+{
+  // ===== Данные свадьбы: всё меняется здесь =====
+  const W = {
+    groom: 'Александр', bride: 'Екатерина',
+    date: [2027, 9, 12],          // год, месяц, день
+    startSGT: '16:00',            // начало по Сингапуру (UTC+8), для отсчёта
+    deadline: '1 июня 2027',
+    venue: '', venueNote: '',     // место скажем позже
+    plan: [
+      ['16:00', 'Встреча гостей', 'Коктейли и лёгкие закуски'],
+      ['17:00', 'Церемония', 'У воды, на закате'],
+      ['18:30', 'Ужин', 'Тосты, истории и первый танец'],
+      ['20:30', 'Вечеринка', 'Танцы под огни Марина-Бэй'],
+      ['23:00', 'Финал', 'Торт и сюрприз для гостей']
+    ],
+    palette: [['#000000', 'чёрный'], ['#2a2a2a', 'графит'], ['#4b2e3a', 'слива'], ['#6f2f45', 'вишня'], ['#8e3d56', 'бордо'],
+              ['#a96478', 'роза'], ['#c48ca0', 'пыльная роза'], ['#d8b0bb', 'пудра'], ['#e8cdd6', 'светлая пудра'], ['#f5e6ec', 'румянец']],
+    drinks: ['Игристое', 'Белое вино', 'Красное вино', 'Коктейли', 'Крепкое', 'Без алкоголя']
+  };
+  // ==============================================
+
+  const root = document.documentElement;
+  root.classList.add('js');
+  const $ = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2, '0');
+  const [Y, M, D] = W.date;
+  const months = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+  const monthsN = ['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь'];
+  const days = ['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+  const date = new Date(Y, M - 1, D);
+
+  $('n1').textContent = W.groom; $('n2').textContent = W.bride;
+  $('when').textContent = `${D} ${months[M - 1]} ${Y}`;
+  $('cal-m').textContent = monthsN[M - 1];
+  $('cal-w').textContent = days[date.getDay()];
+  $('deadline').textContent = W.deadline;
+  $('fc-date').textContent = `${pad(D)}.${pad(M)}.${Y}`;
+  $('sig-date').textContent = `${pad(D)}.${pad(M)}.${Y}`;
+  $('sig-names').textContent = `${W.groom} и ${W.bride}`;
+  if (W.venue) { $('venue').textContent = W.venue; $('venue-note').textContent = W.venueNote; }
+  document.title = `${W.groom} и ${W.bride} - свадьба в Сингапуре`;
+
+  // календарь
+  const lead = (new Date(Y, M - 1, 1).getDay() + 6) % 7;
+  const inMonth = new Date(Y, M, 0).getDate();
+  const prev = new Date(Y, M - 1, 0).getDate();
+  let g = ['пн','вт','ср','чт','пт','сб','вс'].map(w => `<div class="wd">${w}</div>`).join('');
+  for (let i = lead; i > 0; i--) g += `<div class="d x">${prev - i + 1}</div>`;
+  for (let d = 1; d <= inMonth; d++) g += `<div class="d${d === D ? ' hit' : ''}">${d}</div>`;
+  for (let d = 1; d <= (7 - (lead + inMonth) % 7) % 7; d++) g += `<div class="d x">${d}</div>`;
+  $('grid').innerHTML = g;
+
+  // программа
+  $('stops').innerHTML = W.plan.map(() => '<div class="stop rv"><b></b><strong></strong><span></span></div>').join('');
+  [...$('stops').children].forEach((el, i) => {
+    const [t, h, s] = W.plan[i];
+    el.children[0].textContent = t; el.children[1].textContent = h; el.children[2].textContent = s;
+  });
+
+  // дресс-код и напитки
+  $('swatches').innerHTML = W.palette.map(() => '<div><div class="sw"></div><span class="sw-n"></span></div>').join('');
+  [...$('swatches').children].forEach((el, i) => {
+    const sw = el.firstChild;
+    sw.style.backgroundColor = W.palette[i][0]; sw.style.transitionDelay = (i * 0.07) + 's';
+    el.lastChild.textContent = W.palette[i][1];
+  });
+  $('drinks').innerHTML = W.drinks.map(() => '<label class="chip"><input type="checkbox" name="drinks"><span></span></label>').join('');
+  [...$('drinks').children].forEach((el, i) => { el.firstChild.value = W.drinks[i]; el.lastChild.textContent = W.drinks[i]; });
+
+  // салют в финале
+  const fwColors = ['#2a2a2a', '#a96478', '#8e3d56', '#6f2f45'];
+  const fwSpots = [[10, 12], [70, 9], [60, 88], [92, 80]];
+  $('fireworks').innerHTML = fwSpots.map((p, i) =>
+    `<div class="fw" style="left:${p[0]}%;top:${p[1]}%;color:${fwColors[i % 4]};animation-delay:${(i * 0.6).toFixed(2)}s">` +
+    Array.from({ length: 10 }, (_, k) => `<i style="--a:${k * 36}deg"></i>`).join('') + '</div>').join('');
+
+  // отсчёт до начала (время Сингапура UTC+8)
+  const [hh, mm] = W.startSGT.split(':').map(Number);
+  const target = Date.UTC(Y, M - 1, D, hh - 8, mm);
+  const cells = { d: $('cd-d'), h: $('cd-h'), m: $('cd-m'), s: $('cd-s') };
+  const setCell = (el, v) => { if (el.textContent !== v) { el.textContent = v; el.classList.remove('flip'); void el.offsetWidth; el.classList.add('flip'); } };
+  const tick = () => {
+    let t = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    setCell(cells.d, String(Math.floor(t / 86400))); t %= 86400;
+    setCell(cells.h, pad(Math.floor(t / 3600))); t %= 3600;
+    setCell(cells.m, pad(Math.floor(t / 60)));
+    setCell(cells.s, pad(t % 60));
+  };
+  tick(); setInterval(tick, 1000);
+
+  // анкета (демо)
+  $('form').addEventListener('submit', e => { e.preventDefault(); $('fc').classList.add('done'); });
+
+  // появление при прокрутке
+  const io = new IntersectionObserver(es => es.forEach(x => {
+    if (!x.isIntersecting) return;
+    x.target.classList.add('on');
+    if (x.target.id === 'env') setTimeout(() => x.target.classList.add('open'), 300);
+    io.unobserve(x.target);
+  }), { threshold: 0.2, rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('.rv,.pop,.sw,#stamp,#env').forEach(el => io.observe(el));
+
+  // самолётик по маршруту программы
+  const route = $('route'), plane = $('plane'), fill = $('fill'), stops = [...$('stops').children];
+  let ticking = false;
+  const onScroll = () => {
+    ticking = false;
+    const r = route.getBoundingClientRect();
+    const k = Math.min(1, Math.max(0, (innerHeight * 0.6 - r.top) / (r.height - 30)));
+    const top = k * (r.height - 40);
+    plane.style.top = top + 'px';
+    fill.style.height = (top + 12) + 'px';
+    stops.forEach(s => s.classList.toggle('passed', s.offsetTop <= top + 8));
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+}
+</script>
+</body>
+</html>

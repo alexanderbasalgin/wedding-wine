@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-63 -55 126 116" role="img">
+<defs>
+<path id="shine" d="M0-40C4-10 10-4 32 0C10 4 4 10 0 40C-4 10-10 4-32 0C-10-4-4-10 0-40Z"/>
+<path id="love" d="M0 46C-20 30-58 6-54-21C-51-45-21-54 0-29C19-55 54-45 55-17C56 10 23 32 0 46Z"/>
+<path id="star" d="M0-32 10-11 34-9 16 7 21 31 0 19-21 31-16 7-34-9-10-11Z"/>
+<path id="cat-shape" d="M-131-40Q-133-96-115-141Q-111-151-101-146Q-70-132-33-97Q4-104 44-95Q77-126 108-139Q120-144 122-131Q133-90 128-36C168 23 146 84 89 109C45 129-47 130-97 105C-152 78-165 15-131-40Z"/>
+<g id="heartPop" stroke-linecap="round" stroke-linejoin="round">
+ <use href="#love" stroke="#2a2a2a" fill="#2a2a2a" stroke-width="6" transform="translate(4 5)"/>
+ <use href="#love" stroke="#2a2a2a" fill="#c48ca0" stroke-width="6"/>
+ <path d="M-41-14q1-12 12-15" fill="none" stroke="#f5e6ec" stroke-width="6.5"/>
+</g>
+</defs>
+<use href="#heartPop"/>
+</svg>

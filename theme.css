@@ -1,0 +1,123 @@
+@font-face {
+  font-family: "Onest";
+  src: url("./fonts/onest-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-024F,U+0300-036F,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-21FF,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Onest";
+  src: url("./fonts/onest-cyrillic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0400-052F,U+2116,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Unbounded";
+  src: url("./fonts/unbounded-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+0000-024F,U+0300-036F,U+1E00-1EFF,U+2000-206F,U+20AC,U+2122,U+2190-21FF,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Unbounded";
+  src: url("./fonts/unbounded-cyrillic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+0400-052F,U+2116,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+
+/* Переносимые стили. Класс meow ограничивает их область контейнером приглашения. */
+.meow {
+  --bg: #101011;
+  --panel: #1e1e20;
+  --ink: #121213;
+  --paper: #faf9f7;
+  --muted: #b1b1b6;
+  --lime: #beff50;
+  --pink: #ff82b4;
+  --lilac: #b19aff;
+  --stripe: #9966fc;
+  --yellow: #ffda5c;
+  --mint: #71e9da;
+  --peach: #ff9b72;
+  --font: "Onest", Arial, sans-serif;
+  --display: "Unbounded", "Onest", "Arial Black", sans-serif;
+  --radius: 24px;
+  --gap: 18px;
+  --space: clamp(40px, 4vw, 62px);
+  --ease: 180ms ease-out;
+  color: var(--paper);
+  background: var(--bg);
+  font: 500 16px/1.45 var(--font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.meow *, .meow *::before, .meow *::after { box-sizing: border-box }
+.meow .mw-wrap { width: min(90%, 1280px); margin-inline: auto }
+.meow .mw-display {
+  margin: 0 0 0 -.05em;
+  font: 805 clamp(42px, 5.18vw, 74px)/.98 var(--display);
+  letter-spacing: -.043em;
+}
+.meow .mw-heading {
+  margin: 0;
+  font: 820 clamp(28px, 2.65vw, 40px)/1.09 var(--font);
+  letter-spacing: -.048em;
+  text-wrap: balance;
+}
+.meow .mw-kicker {
+  margin: 0;
+  font: 820 clamp(12px, 1.16vw, 17px)/1.2 var(--font);
+  text-transform: uppercase;
+  letter-spacing: .085em;
+}
+.meow .mw-card {
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: clamp(20px, 2vw, 30px);
+  overflow: hidden;
+  isolation: isolate;
+}
+.meow .mw-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  gap: 12px;
+  min-height: 53px;
+  padding: 14px 25px;
+  border: 0;
+  border-radius: 100px;
+  color: var(--paper);
+  background: var(--ink);
+  font: 700 16px/1.2 var(--font);
+  letter-spacing: -.018em;
+  cursor: pointer;
+  transition: transform var(--ease), background-color var(--ease);
+}
+.meow .mw-button svg { width: 19px; height: 19px; flex: none }
+.meow :focus-visible { outline: 3px solid currentColor; outline-offset: 4px }
+.meow .mw-button:focus-visible { outline-color: var(--ink) }
+@media (hover: hover) {
+  .meow .mw-button:hover { transform: translateY(-2px); background: #2c2b30 }
+}
+.meow .mw-button:active { transform: scale(.98) }
+@media (max-width: 1000px) {
+  .meow { --gap: 14px; --radius: 21px }
+  .meow .mw-wrap { width: 92% }
+}
+@media (max-width: 700px) {
+  .meow { --gap: 12px; --radius: 20px }
+  .meow .mw-wrap { width: calc(100% - 32px) }
+  .meow .mw-button { min-height: 46px; padding: 13px 19px; font-size: 15px }
+  .meow .mw-display { font-size: clamp(34px, 10.22vw, 58px); letter-spacing: -.05em }
+}
+@media (prefers-reduced-motion: reduce) {
+  .meow *, .meow *::before, .meow *::after { transition: none !important; animation: none !important }
+  .meow .mw-button:hover, .meow .mw-button:active { transform: none }
+}

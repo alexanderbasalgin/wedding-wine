@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-208 -162 416 304" role="img">
+<defs>
+<path id="shine" d="M0-40C4-10 10-4 32 0C10 4 4 10 0 40C-4 10-10 4-32 0C-10-4-4-10 0-40Z"/>
+<path id="love" d="M0 46C-20 30-58 6-54-21C-51-45-21-54 0-29C19-55 54-45 55-17C56 10 23 32 0 46Z"/>
+<path id="star" d="M0-32 10-11 34-9 16 7 21 31 0 19-21 31-16 7-34-9-10-11Z"/>
+<path id="cat-shape" d="M-131-40Q-133-96-115-141Q-111-151-101-146Q-70-132-33-97Q4-104 44-95Q77-126 108-139Q120-144 122-131Q133-90 128-36C168 23 146 84 89 109C45 129-47 130-97 105C-152 78-165 15-131-40Z"/>
+<g id="blackCat" stroke-linecap="round" stroke-linejoin="round">
+ <use href="#cat-shape" fill="#2a2a2a" stroke="#2a2a2a" stroke-width="7"/>
+ <path fill="#c48ca0" d="M-115-65Q-115-96-105-125Q-83-112-61-90Q-96-80-115-65ZM71-88Q91-106 108-116L112-61Q94-78 71-88Z"/>
+ <path d="M-113-65l17-26-4 16 20-20-4 13M85-76l-6-21 16 19 1-14 15 26" fill="#2a2a2a"/>
+ <g fill="#f5e6ec" transform="translate(9 -1)">
+  <ellipse cx="-52" cy="-2" rx="33" ry="43" transform="rotate(5 -52 -2)"/>
+  <ellipse cx="46" cy="-2" rx="33" ry="43" transform="rotate(5 46 -2)"/>
+  <g fill="#2a2a2a">
+   <ellipse cx="-41" cy="-1" rx="21" ry="31"/><ellipse cx="57" cy="-1" rx="21" ry="31"/>
+  </g>
+  <g fill="white"><ellipse cx="-34" cy="-15" rx="6.8" ry="8.5"/><ellipse cx="64" cy="-15" rx="6.8" ry="8.5"/></g>
+ </g>
+ <path d="M-76-52q10-11 23-10M43-64q15 0 23 9" stroke="#f5e6ec" stroke-width="5.6" fill="none"/>
+ <path d="M-12 52C-8 95 23 95 28 52Q16 53 8 41Q1 54-12 52Z" fill="#a96478" stroke="#f5e6ec" stroke-width="4.3"/>
+ <path d="M-22 46Q-4 62 8 41Q21 61 38 46M8 40v-8" stroke="#f5e6ec" stroke-width="5.5" fill="none"/>
+ <path d="M-1 27Q-3 23 8 23Q20 23 17 28L10 34Q7 36 4 33Z" fill="#c48ca0"/>
+ <g fill="#c48ca0"><ellipse cx="-89" cy="40" rx="24" ry="12"/><ellipse cx="99" cy="38" rx="22" ry="11"/></g>
+ <path d="M-101 45l5-10m4 10 5-10m4 10 5-10M88 43l5-10m4 10 5-10m4 10 5-10" stroke="#8e3d56" stroke-width="3.1" fill="none"/>
+ <path d="M-138 20q-36-14-61-14M-139 34q-42 2-59 8M-130 49q-30 8-53 25M136 22l44-9M135 37l52 8M128 50l46 23" stroke="#2a2a2a" stroke-width="5.3" fill="none"/>
+</g>
+</defs>
+<use href="#blackCat"/>
+</svg>
